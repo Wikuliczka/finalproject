@@ -1,0 +1,206 @@
+.sub-title-4 {
+    font-family: "Inter Tight", sans-serif;
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 100%;
+    color: #000000;
+    text-align: center;
+}
+
+.content-block-4,
+.content-block-5,
+.content-block-6,
+.content-block-7 {
+    width: 354px;
+    padding: 16px;
+    border: 1px solid #E5E5E5;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.content-image {
+    width: 100%;
+    height: 203px;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.sub-title {
+    font-family: "Inter Tight", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    color: #222222;
+    margin-top: 12px;
+}
+
+.detail-text {
+    font-family: "Inter Tight", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: #777777;
+}
+
+.small-title {
+    font-family: "Inter Tight", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    color: #222222;
+}
+
+.action-button {
+    width: 100%;
+    height: 44px;
+    background-color: #8955F5;
+    color: #FFFFFF;
+    border-radius: 9px;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sc-3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+
+
+.content-section-2 {
+    background-image: url(./img/65d3f75cac310b187bd83737eae2afe132a91b3b.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    min-height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.sub-title-9 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 100%;
+    text-align: center;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.description-4 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 100%;
+    text-align: center;
+    color: #FFFFFF;
+
+    max-width: 1000px;
+    margin: 0;
+}
+
+
+
+
+.content-section-3 {}
+
+.content-block-8 {}
+
+.content-image-5 {}
+
+.sub-title-10 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.description-5 {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    opacity: 0.7;
+}
+
+.content-block-9 {}
+
+.content-image-6 {}
+
+.sub-title-11 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.description-6 {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    opacity: 0.7;
+}
+
+.content-block-10 {}
+
+.content-image-7 {}
+
+.sub-title-12 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.description-7 {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    opacity: 0.7;
+}
+
+
+
+
+.content-block-11 {}
+
+.content-block-12 {}
+
+.content-block-13 {}
+
+.content-block-14 {}
+
+.content-block-15 {}
+
+.content-block-16 {}
