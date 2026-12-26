@@ -112,9 +112,9 @@ body {}
 }
 
 .contact-button {
-    width: 130;
-    height: 44;
-    min-width: 44;
+    width: 130px;
+    height: 44px;
+    min-width: 44px;
     padding: 10px 24px;
     gap: 8px;
     opacity: 1;
@@ -279,7 +279,8 @@ body {}
 .content-section-1 {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 40px;
+    padding: 128px 120px;
 }
 
 .sub-title-4 {
@@ -403,9 +404,22 @@ body {}
 
 
 
-.content-section-3 {}
+.content-section-3 {
+    background: #F5F5F5;
+    padding: 160px 120px;
+}
 
-.content-block-8 {}
+.content-block-8,
+.content-block-9,
+.content-block-10 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 192px;
+}
+
+.content-text {}
 
 .content-image-5 {}
 
@@ -428,7 +442,6 @@ body {}
     opacity: 0.7;
 }
 
-.content-block-9 {}
 
 .content-image-6 {}
 
@@ -450,8 +463,6 @@ body {}
     letter-spacing: 0%;
     opacity: 0.7;
 }
-
-.content-block-10 {}
 
 .content-image-7 {}
 
@@ -477,14 +488,78 @@ body {}
 
 
 
+.content-block-13 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 100px;
+    padding: 100px 150px;
+}
+
+.content-block-14,
+.content-block-15,
+.content-block-16 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.footer-title {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 50px;
+}
+
+.footer-link {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+
+
+
+.content-block-12 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 100px 150px;
+}
+
 .content-block-11 {}
 
-.content-block-12 {}
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
 
-.content-block-13 {}
 
-.content-block-14 {}
 
-.content-block-15 {}
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    padding: 60px 56px;
+}
 
-.content-block-16 {}
+
+
+
+
+
+@media (max-width: 1024px) {}
+
+
+@media (max-width: 431px) {}
